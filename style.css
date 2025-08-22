@@ -1,0 +1,375 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+*{
+    padding: 0%;
+    margin:0%;
+}
+body{
+    font-family: "Poppins", sans-serif;
+    background-color: #f3f5f8e3;
+    z-index: 1;
+   
+    
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+    align-items: center;
+    background-color: #626869;
+    color: black;
+    background-position: center;
+    
+
+    
+}
+.navbar{
+    display: flex;
+    gap: 60px;
+    
+}
+.navbar a{
+    text-decoration: none;
+    color:white;
+    font-size: 17px;
+    padding: 5px;
+}
+span{
+    color: rgb(255, 217, 0);
+}
+.navbar a:hover{
+    border-bottom: 2px solid white;
+
+}
+h1{
+    color: white;
+    font-size: 35px;
+    font-weight: bold;
+}
+.side-nav{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    
+    background-color: white;
+    position: fixed;
+    width: 40%;
+    height: 100%;
+    margin-left: 80%;
+    top: 0%;
+    right: -50%;
+    transition: 2s;
+    z-index: 4;
+    background: transparent;
+    backdrop-filter: blur(50px);
+    
+    
+}
+.nav-links{
+    padding: 20px;
+    
+    
+}
+.nav-links a{
+    text-decoration: none;
+    color: black;
+    padding: 3px;
+}
+.nav-link{
+    padding: 10px;
+    margin-bottom: 40px;
+}
+.nav-links a:hover{
+    border-bottom: 2px solid black;
+}
+.nav-links i{
+    padding: 10px;
+}
+.symbol i{
+    color: white;
+    display:none;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 250px;
+    gap: 100px;
+    flex-wrap: wrap;
+
+}
+.spell{
+    color: black;
+    font-size: 90px;
+    
+
+
+}
+.spell span{
+    color: brown;
+}
+.container h2,h3{
+    font-size: 30px;
+}
+.container h3 span{
+    color: brown;
+}
+.container img{
+    width: 110%;
+    height: 15vw;
+    box-shadow: rgba(0, 0, 0, 0.25) 0px 54px 55px, rgba(0, 0, 0, 0.12) 0px -12px 30px, rgba(0, 0, 0, 0.12) 0px 4px 6px, rgba(0, 0, 0, 0.17) 0px 12px 13px, rgba(0, 0, 0, 0.09) 0px -3px 5px;
+}
+
+.transition{
+    background-color: rgb(92, 35, 35);
+    width: 50px;
+    height: 50px;
+    margin-left: 370px;
+    animation: example  2s ease-in-out 0s alternate infinite;
+}
+.transition:hover{
+    animation-play-state: paused;
+}
+.side h1{
+    color:white;
+    font-size: 40px;
+    font-weight: bold;
+    
+    
+   
+    
+}
+.box{
+    min-height: 100vh;
+    margin-top: 16%;
+    padding: 50px;
+    background-color: #535d77;
+    
+    
+}
+
+.container-box{
+    margin-top: 80px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+.Design{
+   padding: 10px;
+    flex-basis: 20px;
+    text-align: center;
+    
+}
+.Design img{
+    border-radius: 50px;
+    
+}
+.scroll{
+    animation: scrolling ease-in;
+    animation-timeline: view();
+    animation-range: entry 0% cover 20%;
+    
+
+
+}
+.Services h1{
+    color: white;
+    padding: 50px;
+    background-color: rgb(124, 119, 119);
+    width: 150px;
+    height: 110px;
+    text-align: center;
+    border-radius: 100px;
+    animation: service 4.5s ease 0s alternate infinite both;
+}
+
+
+.Services{
+    background-color:rgba(0, 0, 0, 0.781);
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    
+
+    
+}
+.Services h2{
+    padding: 40px;
+    margin-left: 60px;
+    color: white;
+    
+
+
+}
+.Services h1:hover{
+    animation-play-state: paused;
+}
+.Services i{
+    color:aqua;
+    padding-right: 5px;
+}
+.Services h3{
+    color: rgb(162, 169, 189);
+    font-size: 35px;
+    padding: 30px;
+    display: none;
+}
+.About{
+    background: url("2148430879.jpg");
+    width: 100%;
+    height:100vh;
+}
+.About h1{
+    padding: 100px;
+    font-size: 40px;
+}
+.About h2{
+    color: white;
+    padding: 100px;
+    margin-left: 100px;
+    font-size: 100px;
+}
+.About span{
+    color: brown;
+}
+.idea{
+    border: 5px solid  brown;
+    width: 50px;
+    height: 50px;
+    margin-left: 17%;
+    animation: idea 2s ease-in alternate infinite both;
+
+}
+.idea:hover{
+    animation-play-state: paused;
+}
+
+@keyframes idea{
+
+    10%{
+        transform: rotateX(0deg) rotateY(0deg)
+        rotateZ(0deg);
+    }
+     30%{
+        transform: rotateX(180deg) rotateY(0deg)
+        rotateZ(0deg);
+    }
+     70%{
+        transform: rotateX(180deg) rotateY(180deg)
+        rotateZ(0deg);
+    }
+     95%{
+        transform: rotateX(180deg) rotateY(180deg)
+        rotateZ(90deg);
+    }
+}
+@keyframes service{
+
+    from{
+        transform: translateX(0px) rotate(0deg);
+        border-radius:0px
+
+    }
+    to{
+        transform: translateX(400px) rotate(0deg);
+        border-radius:150px;
+    }
+}
+
+
+
+@keyframes scrolling{
+
+    from{
+        opacity: 0.4;
+       transform: translateX(-150px);
+        
+    }
+    to{
+        opacity: 1;
+        transform: translateX(0px);
+    }
+}
+
+
+
+
+
+
+
+
+
+
+@keyframes example{
+
+    from{
+        transform: translateX(0px) rotate(0deg);
+    }
+    to{
+        transform: translateX(200px) rotate(180deg);
+        border-radius: 100px;
+        
+    }
+}
+
+
+
+
+
+
+@media screen and (max-width:750px){
+
+    .navbar a{
+        display: none;
+    }
+    .symbol i{
+        display: block;
+    }
+    .spell{
+        font-size: 45px;
+    }
+    .container img{
+        width: 70%;
+        height: 30%;
+        margin-left: 80px;
+    }
+    .container{
+        flex-wrap: wrap;
+        padding:12px;
+        
+    }
+    .container h2,h3{
+        font-size: 25px;
+        margin-top: 10px;
+    }
+    .transition{
+        display: none;
+    }
+    .Design img{
+        flex-wrap: wrap;
+        width: 350px;
+        padding: 10px;;
+    }
+    .auto{
+        display: none;
+    }
+    .Services h1{
+        display: none;
+    }
+    .Services h3{
+        display: block;
+    }
+    .About h2{
+        margin-right: 39px;
+       font-size:45px
+    }
+    .idea{
+        margin-left:240px ;
+    }
+
+    
+    
+}
